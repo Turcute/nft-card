@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bg-color {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 1000px;
+  background-color: #0D192C;
+}
+
+.card {
+  box-shadow: rgba(0, 0, 0, 0.0953);
+  border-radius: 15px;
+  width: 350px;
+  height: 596px;
+  background-color: #15263F;
+}
+
+.card-content {
+  margin-inline: 24px;
+  margin-block: 24px;
+}
+
+.card img {
+  border-radius: 15px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  color: white;
+  font-family: "Outfit";
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  margin-bottom: 16px;
+}
+
+p {
+  color: #8BACD9;
+  font-family: "Outfit";
+  font-weight: 300;
+  font-style: Light;
+  font-size: 18px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  margin-bottom: 24px;
+}
+
+.eth-icon {
+  display: flex;
+  gap: 7px;
+}
+
+span {
+  color: #00FFF8;
+  font-family: "Outfit";
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+}
+
+.user-info {
+  border-top: 1px solid #2E405A;
+  display: flex;
+
+}
+
+.usrr{
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 16px;
+}
+
+.user-img{
+  margin-right: 16px;
+}
+
+.user-id {
+  color: white;
+  font-family: "Outfit";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+}
+
+.user-caption {
+  color: #8BACD9;
+  font-family: "Outfit";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0px;
+}
